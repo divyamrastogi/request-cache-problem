@@ -5,7 +5,6 @@ time to live, and a fetcher on top that avoids loading the same thing twice.
 
 ```
 starter/    cache.js, fetcher.js, test.js   <- start here
-solution/   reference implementation (same tests, all passing)
 ```
 
 Run: `cd starter && node test.js 1` (then 2, 3, 4). Stage 1 starts with 6 of 7 tests failing.
